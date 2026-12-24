@@ -13,84 +13,6 @@
   <link rel="stylesheet" href="https://kit.fontawesome.com/9e9e882896.css" crossorigin="anonymous">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap"
     rel="stylesheet">
-  <style>
-    .heading {
-    text-align: center;
-    font-size: 2.0em;
-    letter-spacing: 1px;
-    padding: 40px;
-    color: white;
-}
-
-    .gallery-image {
-    padding: 20px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-    .gallery-image img {
-    height: 250px;
-    width: 350px;
-    transform: scale(1.0);
-    transition: transform 0.4s ease;
-}
-
-    .img-box {
-    box-sizing: content-box;
-    margin: 10px;
-    height: 250px;
-    width: 350px;
-    overflow: hidden;
-    display: inline-block;
-    color: white;
-    position: relative;
-    
-}
-
-    .caption {
-    position: absolute;
-    bottom: 5px;
-    left: 20px;
-    opacity: 0.0;
-    transition: transform 0.3s ease, opacity 0.3s ease;
-}
-
-    .transparent-box {
-    height: 250px;
-    width: 350px;
-    background-color:rgba(0, 0, 0, 0);
-    position: absolute;
-    top: 0;
-    left: 0;
-    transition: background-color 0.3s ease;
-}
-
-    .img-box:hover img { 
-    transform: scale(1.1);
-}
-
-    .img-box:hover .transparent-box {
-    background-color:rgba(0, 0, 0, 0.5);
-}
-
-    .img-box:hover .caption {
-    transform: translateY(-20px);
-    opacity: 1.0;
-}
-
-    .img-box:hover {
-    cursor: pointer;
-}
-
-    .caption > p:nth-child(2) {
-    font-size: 0.8em;
-}
-
-    .opacity-low {
-    opacity: 0.5;
-}
- </style>
 </head>
   
 <body class="light-theme">
@@ -137,11 +59,11 @@
             </li>
 
             <li>
-              <a href="gallery.html" class="nav-link">Gallery</a>
+              <a href="gallery" class="nav-link">Gallery</a>
             </li>
 
             <li>
-              <a href="contact.html" class="nav-link">Contact</a>
+              <a href="contact" class="nav-link">Contact</a>
             </li>
  
           </ul>
@@ -200,6 +122,8 @@
  
             </ul>
 
+          </div>
+
         </div>
 
       </nav>
@@ -210,14 +134,10 @@
 
   <!---GALLERY--->
  
-  <div class="main">
+  <div class="main gallery-page">
 	<h1>Gallery</h1>
-  <style>
-    h1 {color:white;}
-    h1 {margin-top: -50px;}
-  </style>
   <div class="gallery-image">
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/5D1.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -226,7 +146,7 @@
         </div>
       </div> 
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/5D2.JPG" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -235,7 +155,7 @@
         </div>
       </div>
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/5D3.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -244,7 +164,7 @@
         </div>
       </div>
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/5D4.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -253,7 +173,7 @@
         </div>
       </div> 
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/me1.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -262,7 +182,7 @@
         </div>
       </div> 
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/friend.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -271,7 +191,7 @@
         </div>
       </div> 
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/me3.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -280,7 +200,7 @@
         </div>
       </div> 
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/me2.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -289,7 +209,7 @@
         </div>
       </div> 
     </div>
-    <div class="img-box">
+    <div class="gallery-box">
       <img src="images/my.jpg" alt="" />
       <div class="transparent-box">
         <div class="caption">
@@ -335,7 +255,7 @@
           </li>
 
           <li>
-            <a href="https://hea.uitm.edu.my/v4/index.php/corporate/contact-us" class="footer-link">Contact OUTM</a>
+            <a href="https://hea.uitm.edu.my/v4/index.php/corporate/contact-us" class="footer-link">Contact UITM</a>
           </li>
 
         </ul>
